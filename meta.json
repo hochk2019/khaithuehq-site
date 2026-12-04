@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04T06:14:14+07:00",
-  "generated_at_display": "04/12/2026 06:14",
-  "total": 1170,
-  "with_hs": 874,
+  "generated_at": "2026-12-05T06:15:02+07:00",
+  "generated_at_display": "05/12/2026 06:15",
+  "total": 1177,
+  "with_hs": 881,
   "counts_by_loai": {
-    "xac_dinh_truoc_ma_so": 628,
+    "xac_dinh_truoc_ma_so": 635,
     "phan_tich_phan_loai": 493,
     "khac": 49
   },
   "counts_by_year": {
     "2024": 643,
     "2025": 258,
-    "2026": 269
+    "2026": 276
   },
-  "drive_mapped": 890
+  "drive_mapped": 897
 }
